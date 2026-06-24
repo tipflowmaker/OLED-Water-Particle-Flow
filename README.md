@@ -1,0 +1,2 @@
+# OLED-Water-Particle-Flow
+ESP32C3 MINI核心开发版搭配MPU6050和SSD1306驱动的OLED屏幕模组在面板上通过跳线进行连接，通过mup6050的体感控制随着倾斜摆动实现OLED显示水流粒子反馈的特效显示效果
